@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Mohammad Malkawi — Computer Networks & Cybersecurity"/>
+<img src="assets/banner.svg" width="100%" alt="Mohammad Alyahya — Defense starts at Layer 2"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=22D3EE&center=true&vCenter=true&width=680&lines=Computer+Networks+%26+Cybersecurity+Student;Designing+and+securing+network+infrastructure;Vice+Chair+%E2%80%94+IEEE+Jadara+Student+Branch;Building+AI+tools+and+real-world+systems" alt="Typing intro"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1200&color=D7FF3A&center=true&vCenter=true&width=680&lines=Computer+Networks+%26+Cybersecurity+Student;Designing+and+securing+network+infrastructure;Vice+Chair+%E2%80%94+IEEE+Jadara+Student+Branch;Building+AI+tools+and+real-world+systems" alt="Typing intro"/></a>
 
-<a href="https://malkawi-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0b1626?style=for-the-badge&logo=googlechrome&logoColor=22d3ee" alt="Portfolio"/></a>
-<a href="https://linkedin.com/in/mohammad-h-malkawi-3264b5365"><img src="https://img.shields.io/badge/LinkedIn-0b1626?style=for-the-badge&logo=linkedin&logoColor=22d3ee" alt="LinkedIn"/></a>
-<a href="mailto:malkawimohammadh@gmail.com"><img src="https://img.shields.io/badge/Email-0b1626?style=for-the-badge&logo=gmail&logoColor=22d3ee" alt="Email"/></a>
-<img src="https://img.shields.io/badge/Irbid,_Jordan-0b1626?style=for-the-badge&logo=googlemaps&logoColor=22d3ee" alt="Irbid, Jordan"/>
+<a href="https://malkawi-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-060607?style=for-the-badge&logo=googlechrome&logoColor=D7FF3A" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/mohammad-h-malkawi"><img src="https://img.shields.io/badge/LinkedIn-060607?style=for-the-badge&logo=linkedin&logoColor=D7FF3A" alt="LinkedIn"/></a>
+<a href="mailto:malkawimohammadh@gmail.com"><img src="https://img.shields.io/badge/Email-060607?style=for-the-badge&logo=gmail&logoColor=D7FF3A" alt="Email"/></a>
+<img src="https://img.shields.io/badge/Irbid,_Jordan-060607?style=for-the-badge&logo=googlemaps&logoColor=D7FF3A" alt="Irbid, Jordan"/>
 
 </div>
 
@@ -15,7 +15,7 @@
 
 ## About me
 
-Hi, I'm **Mohammad** — a third-year Computer Networks & Cybersecurity student at Jadara University in Irbid, Jordan.
+Hi, I'm **Mohammad Alyahya** — a third-year Computer Networks & Cybersecurity student at Jadara University in Irbid, Jordan.
 
 I'm interested in how connected systems are built and how they stay safe: how data moves across a network, where that path can be attacked, and how to design infrastructure that holds up. Most of what I build sits where networking meets the physical world, and I lead student engineering programs as Vice Chair of the IEEE Jadara Student Branch.
 
@@ -49,7 +49,7 @@ Most After Effects connectors give an AI a few fixed commands and no way to see 
 | | |
 |:--|:--|
 | **How it works** | A CEP panel inside After Effects listens only on `127.0.0.1` behind a secret token. The MCP server exposes **14 tools**: inspect, run ExtendScript with a motion library, preview, review with automatic checks and a beat-sync score, render, voice-over, music and fonts. Checkpoints, a read-only switch and per-call logging keep it safe. **53 automated checks**, MIT licensed. |
-| **Built with** | ![MCP](https://img.shields.io/badge/MCP-0b1626?style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-0b1626?style=flat-square&logo=nodedotjs&logoColor=22d3ee) ![ExtendScript](https://img.shields.io/badge/ExtendScript-0b1626?style=flat-square&logo=adobeaftereffects&logoColor=22d3ee) ![CEP](https://img.shields.io/badge/CEP_panel-0b1626?style=flat-square) |
+| **Built with** | ![MCP](https://img.shields.io/badge/MCP-060607?style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-060607?style=flat-square&logo=nodedotjs&logoColor=D7FF3A) ![ExtendScript](https://img.shields.io/badge/ExtendScript-060607?style=flat-square&logo=adobeaftereffects&logoColor=D7FF3A) ![CEP](https://img.shields.io/badge/CEP_panel-060607?style=flat-square) |
 
 ### 🌱 [C-Layer](https://malkawi-portfolio.netlify.app/projects/c-layer.html) — Test rig for CO₂-capture materials
 
@@ -58,7 +58,7 @@ Cement makes about 8% of global CO₂, and the materials that capture it wear ou
 | | |
 |:--|:--|
 | **How it works** | 15% CO₂ with ~2% humidity flows through a 2.5 g cartridge until CO₂ breaks through; the curve gives the material's capacity ± error. A six-stage cycle (purge, cool, inlet reading, absorb at 40°C, regenerate at 90–100°C, seal) takes 8–12 minutes per run. Each record is **hash-chained (SHA-256)**, **signed with ECDSA P-256** by a key inside a secure chip, and externally timestamped. |
-| **Built with** | ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-0b1626?style=flat-square&logo=raspberrypi&logoColor=22d3ee) ![NDIR](https://img.shields.io/badge/NDIR_CO₂_sensor-0b1626?style=flat-square) ![PID](https://img.shields.io/badge/PID_control-0b1626?style=flat-square) ![SHA-256](https://img.shields.io/badge/SHA--256_hash_chain-0b1626?style=flat-square) ![ECDSA](https://img.shields.io/badge/ECDSA_P--256-0b1626?style=flat-square) |
+| **Built with** | ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-060607?style=flat-square&logo=raspberrypi&logoColor=D7FF3A) ![NDIR](https://img.shields.io/badge/NDIR_CO₂_sensor-060607?style=flat-square) ![PID](https://img.shields.io/badge/PID_control-060607?style=flat-square) ![SHA-256](https://img.shields.io/badge/SHA--256_hash_chain-060607?style=flat-square) ![ECDSA](https://img.shields.io/badge/ECDSA_P--256-060607?style=flat-square) |
 
 ### 🚦 [SALKA](https://malkawi-portfolio.netlify.app/projects/salka.html) — Adaptive traffic control for Irbid
 
@@ -67,7 +67,7 @@ Most traffic lights in Jordan run on fixed timers, whatever the actual traffic l
 | | |
 |:--|:--|
 | **How it works** | The road network is pulled from **OpenStreetMap** into **SUMO**. A Python controller reads queues, waiting times and occupancy live through **TraCI** and gives congested approaches longer greens. |
-| **Built with** | ![Python](https://img.shields.io/badge/Python-0b1626?style=flat-square&logo=python&logoColor=22d3ee) ![SUMO](https://img.shields.io/badge/SUMO-0b1626?style=flat-square) ![TraCI](https://img.shields.io/badge/TraCI-0b1626?style=flat-square) ![OpenStreetMap](https://img.shields.io/badge/OpenStreetMap-0b1626?style=flat-square&logo=openstreetmap&logoColor=22d3ee) |
+| **Built with** | ![Python](https://img.shields.io/badge/Python-060607?style=flat-square&logo=python&logoColor=D7FF3A) ![SUMO](https://img.shields.io/badge/SUMO-060607?style=flat-square) ![TraCI](https://img.shields.io/badge/TraCI-060607?style=flat-square) ![OpenStreetMap](https://img.shields.io/badge/OpenStreetMap-060607?style=flat-square&logo=openstreetmap&logoColor=D7FF3A) |
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
@@ -90,11 +90,11 @@ Most traffic lights in Jordan run on fixed timers, whatever the actual traffic l
 
 <br/><br/>
 
-![Cisco](https://img.shields.io/badge/Cisco-0b1626?style=for-the-badge&logo=cisco&logoColor=22d3ee)
-![Wireshark](https://img.shields.io/badge/Wireshark-0b1626?style=for-the-badge&logo=wireshark&logoColor=22d3ee)
-![NVIDIA Jetson](https://img.shields.io/badge/NVIDIA_Jetson-0b1626?style=for-the-badge&logo=nvidia&logoColor=76B900)
-![SUMO](https://img.shields.io/badge/SUMO-0b1626?style=for-the-badge)
-![MCP](https://img.shields.io/badge/MCP-0b1626?style=for-the-badge)
+![Cisco](https://img.shields.io/badge/Cisco-060607?style=for-the-badge&logo=cisco&logoColor=D7FF3A)
+![Wireshark](https://img.shields.io/badge/Wireshark-060607?style=for-the-badge&logo=wireshark&logoColor=D7FF3A)
+![NVIDIA Jetson](https://img.shields.io/badge/NVIDIA_Jetson-060607?style=for-the-badge&logo=nvidia&logoColor=D7FF3A)
+![SUMO](https://img.shields.io/badge/SUMO-060607?style=for-the-badge&labelColor=060607&color=D7FF3A)
+![MCP](https://img.shields.io/badge/MCP-060607?style=for-the-badge)
 
 </div>
 
